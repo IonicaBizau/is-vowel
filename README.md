@@ -36,7 +36,8 @@ console.log(IsVowel("c"));
 
 ## :memo: Documentation
 
-### `IsVowel(input)`
+### `IsVowel(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Checks if the input is a vowel.
 
 #### Params

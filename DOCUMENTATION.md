@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `IsVowel(input)`
+### `IsVowel(input)` <sup><small><kbd>function</kbd></small></sup>
+
 Checks if the input is a vowel.
 
 #### Params
